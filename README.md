@@ -27,19 +27,25 @@ Imported Ontologies
 This ontology builds on top of EMMO. See the following table for version
 compatibilies:
 
-| Imported Ontologies | Version           |
-| ------------------- | ----------------- |
-| [EMMO][1]           | 1.0.0-beta        |
-| [CIF-ontology][2]   | 0.1.0             |
+| Crystallography | [EMMO][1] |
+| --------------- | --------- |
+| 0.1.0           | 1.0.4     |
+| 0.0.1           | 1.0.0-beta (and [CIF ontology][2] 0.1.0) |
+
+From version 0.1.0 the CIF ontology is no longer imported, since it is not yet
+available for EMMO 1.0.4. It will be added back when it is. The links to the
+CIF core dictionary are kept as annotations (`cifLabel` and `cifMatch`).
 
 
 
 Obtaining the Crystallography Domain Ontology
 ---------------------------------------------
-The Crystallography Domain Ontology can be access or opened in Protege
-using the following url
+The Crystallography Domain Ontology can be accessed or opened in Protege
+using its IRI
 
-    https://raw.githubusercontent.com/emmo-repo/domain-crystallography/master/crystallography.ttl
+    https://w3id.org/emmo/domain/crystallography
+
+or a specific version, e.g. https://w3id.org/emmo/domain/crystallography/0.1.0.
 
 It can also be cloned from its [GitHub repository][3].  With [ssh
 access to GitHub][github-ssh] set up, the Crystallography Domain
@@ -47,16 +53,16 @@ Ontology can be cloned with
 
     git clone git@github.com:emmo-repo/domain-crystallography.git
 
-In EMMO-python correct import is obatined with
+With [EMMOntoPy](https://github.com/emmo-repo/EMMOntoPy) it can be loaded with
 
 ```python
-from emmo import get_ontology
+from ontopy import get_ontology
 
 # Loading crystallography from local repository
 cryst = get_ontology('/path/to/crystallography.ttl').load()
 
 # Loading crystallography from web
-cryst = get_ontology('https://raw.githubusercontent.com/emmo-repo/domain-crystallography/master/crystallography.ttl').load()
+cryst = get_ontology('https://w3id.org/emmo/domain/crystallography').load()
 ```
 
 
@@ -91,7 +97,7 @@ Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4
 
 
 [1]: https://github.com/emmo-repo/EMMO
-[2]: https://github.com/emmo-repo/CIF-ontology
+[2]: https://github.com/emmo-repo/domain-cif
 [3]: https://github.com/emmo-repo/domain-crystallography
 [github]: https://github.com/
 [github-ssh]: https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent

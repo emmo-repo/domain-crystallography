@@ -1,3 +1,10 @@
 *~
 old
 catalog-v001.xml
+
+# Local output from ontokit / ontoconvert
+build/
+public/
+
+# Python
+__pycache__/
