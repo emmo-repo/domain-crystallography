@@ -1,4 +1,5 @@
-[![CI tests](https://github.com/emmo-repo/domain-crystallography/workflows/CI%20emmocheck/badge.svg)](https://github.com/emmo-repo/domain-crystallography/actions/)
+[![CI tests](https://github.com/emmo-repo/domain-crystallography/actions/workflows/ci_tests.yml/badge.svg)](https://github.com/emmo-repo/domain-crystallography/actions/workflows/ci_tests.yml)
+[![Docs](https://github.com/emmo-repo/domain-crystallography/actions/workflows/cd_ghpages.yml/badge.svg)](https://emmo-repo.github.io/domain-crystallography/)
 [![DOI](https://zenodo.org/badge/357254456.svg)](https://zenodo.org/badge/latestdoi/357254456)
 
 
@@ -59,11 +60,43 @@ With [EMMOntoPy](https://github.com/emmo-repo/EMMOntoPy) it can be loaded with
 from ontopy import get_ontology
 
 # Loading crystallography from local repository
-cryst = get_ontology('/path/to/crystallography.ttl').load()
+cryst = get_ontology('/path/to/crystallography.ttl').load(url_from_catalog=True)
 
 # Loading crystallography from web
 cryst = get_ontology('https://w3id.org/emmo/domain/crystallography').load()
 ```
+
+
+Documentation
+-------------
+The documentation of the Crystallography Domain Ontology is published at
+https://emmo-repo.github.io/domain-crystallography/.
+
+It is generated with `ontokit` from [EMMOntoPy](https://github.com/emmo-repo/EMMOntoPy).
+The configuration is in `.ontokit_conf.yml`.
+
+To build the documentation locally (output in `public/`):
+
+```sh
+pip install "EMMOntoPy[ontokit]"
+ontoconvert -sawe --namespace="emmo:https://w3id.org/emmo#" \
+    --namespace="cryst:https://w3id.org/emmo/domain/crystallography#" \
+    --base-iri="https://w3id.org/emmo/domain/crystallography#" \
+    --iri="https://w3id.org/emmo/domain/crystallography" \
+    crystallography.ttl build/crystallography.ttl
+ontokit docs --iri-regex=https://w3id.org/emmo/domain/crystallography .
+```
+
+
+Repository content
+------------------
+- `crystallography.ttl`: the ontology.
+- `crystallography-dependencies.ttl`: imports the ontologies that
+  crystallography depends on (EMMO 1.0.4).
+- `catalog-v001.xml`: maps the IRIs to the local files, for Protégé and EMMOntoPy.
+- `.ontokit_conf.yml`: configuration for `ontokit`.
+- `.github/workflows/`: CI tests (`emmocheck`), publishing of the
+  documentation to GitHub Pages and release of new versions.
 
 
 Attributions and credits
@@ -78,7 +111,7 @@ Area Interoperability][EMMC-interoperability].
 - Casper Welzel Andersen, EPFL
 
 ### Projects
-- Demystify ontologies - Internal project at [SINTEF](www.sintef.no)
+- Demystify ontologies - Internal project at [SINTEF](https://www.sintef.no)
 - [OntoTrans](https://ontotrans.eu/);
   Grant Agreement No: 862136
   <img src="https://ontotrans.eu/wp-content/uploads/2020/05/ot_logo_rosa_gro%C3%9F.svg" height="50">
@@ -88,6 +121,8 @@ Area Interoperability][EMMC-interoperability].
 - [BIG-MAP](https://www.big-map.eu/);
   Grant Agreement No: 957189
   <img src="https://avatars1.githubusercontent.com/u/72801303?s=200&v=4" height="50">
+- DYNCAT;
+  funded by the Research Council of Norway (FRIPRO) under grant agreement 356805 .
 
 
 License
