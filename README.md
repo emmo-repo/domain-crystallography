@@ -28,10 +28,10 @@ Imported Ontologies
 This ontology builds on top of EMMO. See the following table for version
 compatibilies:
 
-| Crystallography | [EMMO][1] |
-| --------------- | --------- |
-| 0.1.0           | 1.0.4     |
-| 0.0.1           | 1.0.0-beta (and [CIF ontology][2] 0.1.0) |
+| Crystallography | [EMMO][1] | Status |
+| --------------- | --------- | ------ |
+| 0.1.0           | 1.0.4     | Development | 
+| 0.0.1           | 1.0.0-beta (and [CIF ontology][2] 0.1.0) | Development |
 
 From version 0.1.0 the CIF ontology is no longer imported, since it is not yet
 available for EMMO 1.0.4. It will be added back when it is. The links to the

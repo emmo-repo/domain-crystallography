@@ -16,7 +16,7 @@
                                                dcterms:abstract """A toplevel crystallography ontology based on EMMO and the CIF core dictionary.
 
 It is implemented as a formal language.""" ;
-                                               dcterms:license "Creative Commons BY 4.0" .
+                                               dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
 
 #################################################################
 #    Annotation properties
