@@ -3,19 +3,54 @@ ONTOLOGY_PREFIX: cryst
 ONTOLOGY_IRI: https://w3id.org/emmo/domain/crystallography
 GITHUB_REPOSITORY: emmo-repo/domain-crystallography
 BUILD_DIR: build
+GIT_REPOSITORY: emmo-repo/domain-crystallography
+GIT_BASE_URL: github.com
+REFERENCE_SUBSECTIONS: all
+REFERENCE_IMPORTED: 'false'
+REFERENCE_RECURSIVE: 'true'
+REFERENCE_IRI_REGEX: None#
 
-# Optional: select subsections for the primary reference index.
-# Default is "all".
+# Optional settings for `ontokit docs` reference indices.
+# Select subsections for the primary reference index. Default is "all".
 # REFERENCE_SUBSECTIONS: all
 # Example subset:
 # REFERENCE_SUBSECTIONS: classes,annotation_properties,data_properties,object_properties,individuals
 #
+# REFERENCE_IMPORTED: false
+# REFERENCE_RECURSIVE: true
+# This regex is used to filter which IRIs are included in the primary reference index. Default is the ontology IRI.
+# REFERENCE_IRI_REGEX: https://example.com/myonto#
+#
+# Show IRI, version and abstract below each module header. Default is true.
+# REFERENCE_MODULE_SUMMARY: true
+#
+# Entities (IRIs/CURIEs) and modules (IRI, version IRI or name) to leave
+# out of the reference indices. See ontopy/ontokit/README.md.
+# REFERENCE_EXCLUDE: []
+# REFERENCE_EXCLUDE_MODULES: []
+#
+# Preferred order of the modules (IRI, version IRI or name) in the
+# reference indices. Modules not listed are shown after these.
+# REFERENCE_MODULE_ORDER: []
+#
+# About page with the ontology metadata. See ontopy/ontokit/README.md.
+# ABOUT_PAGE: true
+# ABOUT_TITLE: About
+# ABOUT_ORDER: [dcterms:abstract, dcterms:creator, owl:imports]
+# ABOUT_EXCLUDE: [rdfs:comment]
+#
 # Optional: additional reference indices for `ontokit docs`.
 # REFERENCE_INDICES:
-#   - ontology_file: build/other-ontology.ttl
-#     title: Other Ontology Reference
-#     docfile: other-reference.rst
-#     iri_regex: https://example.org/other
+#   - title: Combined reference
+#     ontology_files:
+#       - modules/moduleA.ttl
+#       - modules/moduleB.ttl
+#     docfile: combined-reference.rst
 #     imported: false
 #     recursive: false
 #     subsections: all
+#     module_summary: true
+#     exclude_modules: []  # Overrides REFERENCE_EXCLUDE_MODULES
+#     module_order: []  # Overrides REFERENCE_MODULE_ORDER
+#
+# The deprecated `ontology_file` singular key remains accepted temporarily.
