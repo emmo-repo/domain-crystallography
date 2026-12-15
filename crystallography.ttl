@@ -13,7 +13,7 @@
                                                owl:versionIRI <https://w3id.org/emmo/domain/crystallography/0.1.0> ;
                                                owl:versionInfo "0.1.0" ;
                                                owl:imports <https://w3id.org/emmo/domain/crystallography/0.1.0/dependencies> ;
-                                               dcterms:abstract """A toplevel crystallography ontology based on EMMO and the CIF core dictionary.
+                                               dcterms:abstract """A crystallography domain ontology based on EMMO and the CIF core dictionary.
 
 It is implemented as a formal language.""" ;
                                                dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
