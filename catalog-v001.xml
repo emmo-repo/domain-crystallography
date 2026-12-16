@@ -3,6 +3,6 @@
     <group id="Folder Repository, directory=, recursive=true, Auto-Update=false, version=2" prefer="public" xml:base="">
         <uri name="https://w3id.org/emmo/domain/crystallography/0.1.0" uri="crystallography.ttl"/>
 	# <uri name="https://w3id.org/emmo/domain/crystallography/0.1.0/dependencies" uri="https://w3id.org/emmo/domain/crystallography/0.1.0/dependencies"/>
-        <uri name="https://w3id.org/emmo/domain/crystallography/0.1.0/dependencies" uri="crystallography-dependencies"/>
+        <uri name="https://w3id.org/emmo/domain/crystallography/0.1.0/dependencies" uri="crystallography-dependencies.ttl"/>
     </group>
 </catalog>
