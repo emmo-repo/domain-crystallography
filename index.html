@@ -1,0 +1,655 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Crystallography Domain Ontology &#8212; Crystallography Ontology</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=5e03abd7" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=a95f357e85573c9b56d5"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5" />
+
+    <script src="_static/documentation_options.js?v=01f34227"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="_static/toc-collapsible.js?v=608593b7"></script>
+    <link rel="author" title="About these documents" href="about.html" />
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="crystallography" href="about.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="#">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Crystallography Ontology</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    About
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="crystallography.html">
+    Reference Index
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/emmo-repo/domain-crystallography" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://w3id.org/emmo/domain/crystallography" title="Ontology Homepage" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-globe fa-lg" aria-hidden="true"></i><span class="visually-hidden">Ontology Homepage</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://emmo-repo.github.io/domain-crystallography/widoco/index-en.html" title="WIDOCO Documentation" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-file-lines fa-lg" aria-hidden="true"></i><span class="visually-hidden">WIDOCO Documentation</span></a>
+        </li>
+</ul></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item">
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    About
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="crystallography.html">
+    Reference Index
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/emmo-repo/domain-crystallography" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://w3id.org/emmo/domain/crystallography" title="Ontology Homepage" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-globe fa-lg" aria-hidden="true"></i><span class="visually-hidden">Ontology Homepage</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://emmo-repo.github.io/domain-crystallography/widoco/index-en.html" title="WIDOCO Documentation" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-file-lines fa-lg" aria-hidden="true"></i><span class="visually-hidden">WIDOCO Documentation</span></a>
+        </li>
+</ul></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item">
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+        <div class="sidebar-primary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#status">Status</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#imported-ontologies">Imported Ontologies</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#obtaining-the-crystallography-domain-ontology">Obtaining the Crystallography Domain Ontology</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#documentation">Documentation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#repository-content">Repository content</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#attributions-and-credits">Attributions and credits</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#contributors">Contributors</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#projects">Projects</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#license">License</a></li>
+</ul>
+  </nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none"></div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="toctree-wrapper compound">
+</div>
+<p><a class="reference external" href="https://github.com/emmo-repo/domain-crystallography/actions/workflows/ci_tests.yml"><img alt="CI tests" src="https://github.com/emmo-repo/domain-crystallography/actions/workflows/ci_tests.yml/badge.svg" /></a>
+<a class="reference external" href="https://emmo-repo.github.io/domain-crystallography/"><img alt="Docs" src="https://github.com/emmo-repo/domain-crystallography/actions/workflows/cd_ghpages.yml/badge.svg" /></a>
+<a class="reference external" href="https://zenodo.org/badge/latestdoi/357254456"><img alt="DOI" src="https://zenodo.org/badge/357254456.svg" /></a></p>
+<section id="crystallography-domain-ontology">
+<h1>Crystallography Domain Ontology<a class="headerlink" href="#crystallography-domain-ontology" title="Link to this heading">#</a></h1>
+<p>A crystallography domain ontology based on <a class="reference external" href="https://github.com/emmo-repo/EMMO">EMMO</a> and the <a class="reference external" href="https://github.com/emmo-repo/domain-cif">CIF core</a> dictionary.
+It is implemented as a formal language.</p>
+<section id="status">
+<h2>Status<a class="headerlink" href="#status" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>[ ] Proposal</p></li>
+<li><p>[X] accepted, under development</p></li>
+<li><p>[ ] official</p></li>
+</ul>
+<p>This domain ontology is work-in-progress (WIP), it is in the process
+of being accepted as a task group by the EMMC.</p>
+<ul class="simple">
+<li><p>Application submitted: 15 June 2020</p></li>
+<li><p>Application accepted on: TBD</p></li>
+</ul>
+</section>
+<section id="imported-ontologies">
+<h2>Imported Ontologies<a class="headerlink" href="#imported-ontologies" title="Link to this heading">#</a></h2>
+<p>This ontology builds on top of EMMO. See the following table for version
+compatibilies:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Crystallography</p></th>
+<th class="head"><p><a class="reference external" href="https://github.com/emmo-repo/EMMO">EMMO</a></p></th>
+<th class="head"><p>Status</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0.1.0</p></td>
+<td><p>1.0.4</p></td>
+<td><p>Development</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.0.1</p></td>
+<td><p>1.0.0-beta (and <a class="reference external" href="https://github.com/emmo-repo/domain-cif">CIF ontology</a> 0.1.0)</p></td>
+<td><p>Development</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>From version 0.1.0 the CIF ontology is no longer imported, since it is not yet
+available for EMMO 1.0.4. It will be added back when it is. The links to the
+CIF core dictionary are kept as annotations (<code class="docutils literal notranslate"><span class="pre">cifLabel</span></code> and <code class="docutils literal notranslate"><span class="pre">cifMatch</span></code>).</p>
+</section>
+<section id="obtaining-the-crystallography-domain-ontology">
+<h2>Obtaining the Crystallography Domain Ontology<a class="headerlink" href="#obtaining-the-crystallography-domain-ontology" title="Link to this heading">#</a></h2>
+<p>The Crystallography Domain Ontology can be accessed or opened in Protege
+using its IRI</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>https://w3id.org/emmo/domain/crystallography
+</pre></div>
+</div>
+<p>or a specific version, e.g. https://w3id.org/emmo/domain/crystallography/0.1.0.</p>
+<p>It can also be cloned from its <a class="reference external" href="https://github.com/emmo-repo/domain-crystallography">GitHub repository</a>.  With <a class="reference external" href="https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent">ssh
+access to GitHub</a> set up, the Crystallography Domain
+Ontology can be cloned with</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>git clone git@github.com:emmo-repo/domain-crystallography.git
+</pre></div>
+</div>
+<p>With <a class="reference external" href="https://github.com/emmo-repo/EMMOntoPy">EMMOntoPy</a> it can be loaded with</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ontopy</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_ontology</span>
+
+<span class="c1"># Loading crystallography from local repository</span>
+<span class="n">cryst</span> <span class="o">=</span> <span class="n">get_ontology</span><span class="p">(</span><span class="s1">'/path/to/crystallography.ttl'</span><span class="p">)</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">url_from_catalog</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Loading crystallography from web</span>
+<span class="n">cryst</span> <span class="o">=</span> <span class="n">get_ontology</span><span class="p">(</span><span class="s1">'https://w3id.org/emmo/domain/crystallography'</span><span class="p">)</span><span class="o">.</span><span class="n">load</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="documentation">
+<h2>Documentation<a class="headerlink" href="#documentation" title="Link to this heading">#</a></h2>
+<p>The documentation of the Crystallography Domain Ontology is published at
+https://emmo-repo.github.io/domain-crystallography/.</p>
+<p>It is generated with <code class="docutils literal notranslate"><span class="pre">ontokit</span></code> from <a class="reference external" href="https://github.com/emmo-repo/EMMOntoPy">EMMOntoPy</a>.
+The configuration is in <code class="docutils literal notranslate"><span class="pre">.ontokit_conf.yml</span></code>.</p>
+<p>To build the documentation locally (output in <code class="docutils literal notranslate"><span class="pre">public/</span></code>):</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"EMMOntoPy[ontokit]"</span>
+ontoconvert<span class="w"> </span>-sawe<span class="w"> </span>--namespace<span class="o">=</span><span class="s2">"emmo:https://w3id.org/emmo#"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--namespace<span class="o">=</span><span class="s2">"cryst:https://w3id.org/emmo/domain/crystallography#"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--base-iri<span class="o">=</span><span class="s2">"https://w3id.org/emmo/domain/crystallography#"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--iri<span class="o">=</span><span class="s2">"https://w3id.org/emmo/domain/crystallography"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>crystallography.ttl<span class="w"> </span>build/crystallography.ttl
+ontokit<span class="w"> </span>docs<span class="w"> </span>--iri-regex<span class="o">=</span>https://w3id.org/emmo/domain/crystallography<span class="w"> </span>.
+</pre></div>
+</div>
+</section>
+<section id="repository-content">
+<h2>Repository content<a class="headerlink" href="#repository-content" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">crystallography.ttl</span></code>: the ontology.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">crystallography-dependencies.ttl</span></code>: imports the ontologies that
+crystallography depends on (EMMO 1.0.4).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">catalog-v001.xml</span></code>: maps the IRIs to the local files, for Protégé and EMMOntoPy.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.ontokit_conf.yml</span></code>: configuration for <code class="docutils literal notranslate"><span class="pre">ontokit</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/</span></code>: CI tests (<code class="docutils literal notranslate"><span class="pre">emmocheck</span></code>), publishing of the
+documentation to GitHub Pages and release of new versions.</p></li>
+</ul>
+</section>
+<section id="attributions-and-credits">
+<h2>Attributions and credits<a class="headerlink" href="#attributions-and-credits" title="Link to this heading">#</a></h2>
+<p>The Crystallography Domain Ontology is developed and maintained by the
+<a class="reference external" href="https://emmc.eu/">EMMC</a> Crystallography Domain Ontology Task Group within the <a class="reference external" href="https://emmc.eu/activities/emmc-focus-areas/interoperability">EMMC Focus
+Area Interoperability</a>.</p>
+<section id="contributors">
+<h3>Contributors<a class="headerlink" href="#contributors" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Jesper Friis, SINTEF</p></li>
+<li><p>Francesca Lønstad Bleken, SINTEF</p></li>
+<li><p>Casper Welzel Andersen, EPFL</p></li>
+</ul>
+</section>
+<section id="projects">
+<h3>Projects<a class="headerlink" href="#projects" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Demystify ontologies - Internal project at <a class="reference external" href="https://www.sintef.no">SINTEF</a></p></li>
+<li><p><a class="reference external" href="https://ontotrans.eu/">OntoTrans</a>;
+Grant Agreement No: 862136
+<img src="https://ontotrans.eu/wp-content/uploads/2020/05/ot_logo_rosa_gro%C3%9F.svg" height="50"></p></li>
+<li><p><a class="reference external" href="https://www.the-marketplace-project.eu/">MarketPlace</a>;
+Grant Agreement No: 760173
+<img src="https://www.the-marketplace-project.eu/content/dam/iwm/the-marketplace-project/images/MARKETPLACE_LOGO_300dpi.png" width="120"></p></li>
+<li><p><a class="reference external" href="https://www.big-map.eu/">BIG-MAP</a>;
+Grant Agreement No: 957189
+<img src="https://avatars1.githubusercontent.com/u/72801303?s=200&v=4" height="50"></p></li>
+<li><p>DYNCAT;
+funded by the Research Council of Norway (FRIPRO) under grant agreement 356805 .</p></li>
+</ul>
+</section>
+</section>
+<section id="license">
+<h2>License<a class="headerlink" href="#license" title="Link to this heading">#</a></h2>
+<p>The crystallography domain ontology is released under the <a class="reference external" href="https://creativecommons.org/licenses/by/4.0/legalcode">Creative
+Commons Attribution 4.0 International</a> license (CC BY 4.0).</p>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div class="sidebar-secondary-item">
+  <div class="sidebar-secondary-item__title">Reference Indices</div>
+  <ul class="bd-sidenav">
+      <li><a href="about.html">About</a></li>
+      <li><a href="crystallography.html">Reference Index</a></li>
+  </ul>
+</div></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright https://creativecommons.org/licenses/by/4.0.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+    <div class="footer-items__center">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.19.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

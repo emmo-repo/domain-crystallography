@@ -1,0 +1,194 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "crystallography": "https://w3id.org/emmo/domain/crystallography#",
+    "cifLabel": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "cifMatch": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "CellVolume": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_971a2a1d_d923_47ac_9315_2187e7594542",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Constituent": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ConventionalUnitCell": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Crystal": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CrystalStructure": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CrystalSystem": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CrystallographicSymbol": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Crystallographical": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Cubic": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FractionalPosition": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FractionalPositionA": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FractionalPositionB": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_216efd86_d095_49db_bc74_c9f808577940",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FractionalPositionC": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "HallSymbol": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "HermannMauguinSymbol": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_f3295691_a01e_4454_a40e_35903ad93485",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Hexagonal": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameter": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameterA": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameterAlpha": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_4f586c18_897b_4568_94b8_3960592c1438",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameterB": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameterBeta": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameterC": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeParameterGamma": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LatticeVector": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Monoclinic": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Occupancy": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Orthorhombic": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PrimitiveUnitCell": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RotationMatrix": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Shape3x3Matrix": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Site": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SiteLabel": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Spacegroup": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SpacegroupNumber": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SpacegroupSettingNumber": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Species": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SymmetryMultiplicity": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SymmetryOperation": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SymmetryOperationString": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Tetragonal": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TranslationVector": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Triclinic": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Trigonal": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "UnitCell": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "WyckoffSymbol": {
+      "@id": "https://w3id.org/emmo/domain/crystallography#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    }
+  }
+}

@@ -1,0 +1,2246 @@
+
+===============
+Reference Index
+===============
+
+
+
+Crystallography
+===============
+
+
+See :doc:`about` for the metadata of this ontology.
+
+
+
+.. _crystallography-classes:
+
+Classes
+-------
+
+.. raw:: html
+
+   <div id="EMMO_971a2a1d_d923_47ac_9315_2187e7594542"></div>
+   <div id="CellVolume"></div>
+
+CellVolume
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_971a2a1d_d923_47ac_9315_2187e7594542' onclick="if(!document.getElementById('EMMO_971a2a1d_d923_47ac_9315_2187e7594542')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_971a2a1d_d923_47ac_9315_2187e7594542'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_971a2a1d_d923_47ac_9315_2187e7594542</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CellVolume</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Volume of the unit cell.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_volume</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_f1a51559_aa3d_43a0_9327_918039f0dfed'>Volume</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605"></div>
+   <div id="Constituent"></div>
+
+Constituent
+^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605' onclick="if(!document.getElementById('EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Constituent</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The union of Atom and Molecule.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_9fa966c7_5231_409e_841f_b4c5fd33732a'>PolyatomicEntity</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff"></div>
+   <div id="ConventionalUnitCell"></div>
+
+ConventionalUnitCell
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff' onclick="if(!document.getElementById('EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ConventionalUnitCell</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The smallest unit cell that contains the same point group symmetries as the overall lattice.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375' onclick="if(!document.getElementById('EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375'; return false;}">UnitCell</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_69dab453_6596_464d_a21d_d64643f4ed9b"></div>
+   <div id="Crystal"></div>
+
+Crystal
+^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b' onclick="if(!document.getElementById('EMMO_69dab453_6596_464d_a21d_d64643f4ed9b')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Crystal</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal is a solid  whos constituents are ordered.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_a2b006f2_bbfd_4dba_bcaa_3fca20cd6be1'>Solid</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_dc57d998_23db_4d8e_b2cd_f346b195b846'>hasSpatialPart</a> some <a href='#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605' onclick="if(!document.getElementById('EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605'; return false;}">Constituent</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721"></div>
+   <div id="CrystalStructure"></div>
+
+CrystalStructure
+^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721' onclick="if(!document.getElementById('EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CrystalStructure</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The crystal structure describes of the ordered arrangement of species in a crystal.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> some <a href='#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550' onclick="if(!document.getElementById('EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550'; return false;}">Site</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">Spacegroup</a></li><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) only <a href='#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b' onclick="if(!document.getElementById('EMMO_69dab453_6596_464d_a21d_d64643f4ed9b')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b'; return false;}">Crystal</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375' onclick="if(!document.getElementById('EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375'; return false;}">UnitCell</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c"></div>
+   <div id="CrystalSystem"></div>
+
+CrystalSystem
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c' onclick="if(!document.getElementById('EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CrystalSystem</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The name of the system of geometric crystal classes of space groups (crystal system) to which the space group belongs.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_space_group_crystal_system</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_6028825a_008a_4163_96fb_0af1bdc15695"></div>
+   <div id="CrystallographicSymbol"></div>
+
+CrystallographicSymbol
+^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_6028825a_008a_4163_96fb_0af1bdc15695' onclick="if(!document.getElementById('EMMO_6028825a_008a_4163_96fb_0af1bdc15695')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CrystallographicSymbol</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A symbol that stands for a crystallographical concept in the language of the crystallographical domain.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">equivalentTo</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a> and <a href='https://w3id.org/emmo#EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527'>Symbol</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166' onclick="if(!document.getElementById('EMMO_f12310ea_4957_49cb_8ff0_1d13849de166')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166'; return false;}">WyckoffSymbol</a>, <a href='#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0' onclick="if(!document.getElementById('EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0'; return false;}">Species</a>, <a href='#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec' onclick="if(!document.getElementById('EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec'; return false;}">SiteLabel</a>, <a href='#EMMO_f3295691_a01e_4454_a40e_35903ad93485' onclick="if(!document.getElementById('EMMO_f3295691_a01e_4454_a40e_35903ad93485')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f3295691_a01e_4454_a40e_35903ad93485'; return false;}">HermannMauguinSymbol</a>, <a href='#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6' onclick="if(!document.getElementById('EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6'; return false;}">HallSymbol</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_9380ab64_0363_4804_b13f_3a8a94119a76'>hasProperPart</a> only not <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06"></div>
+   <div id="Crystallographical"></div>
+
+Crystallographical
+^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Crystallographical</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The symbolic object defining the basis for crystallography.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8'>Language</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0' onclick="if(!document.getElementById('EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0'; return false;}">LatticeParameter</a>, <a href='#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6' onclick="if(!document.getElementById('EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6'; return false;}">LatticeParameterA</a>, <a href='#EMMO_216efd86_d095_49db_bc74_c9f808577940' onclick="if(!document.getElementById('EMMO_216efd86_d095_49db_bc74_c9f808577940')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_216efd86_d095_49db_bc74_c9f808577940'; return false;}">FractionalPositionB</a>, <a href='#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550' onclick="if(!document.getElementById('EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550'; return false;}">Site</a>, <a href='#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669' onclick="if(!document.getElementById('EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669'; return false;}">FractionalPositionA</a>, <a href='#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989' onclick="if(!document.getElementById('EMMO_7d6d49ac_18d2_4c98_b16d_621877272989')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989'; return false;}">LatticeParameterB</a>, <a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">Spacegroup</a>, <a href='#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6' onclick="if(!document.getElementById('EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6'; return false;}">FractionalPositionC</a>, <a href='#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce' onclick="if(!document.getElementById('EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce'; return false;}">SymmetryOperationString</a>, <a href='#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c' onclick="if(!document.getElementById('EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c'; return false;}">CrystalSystem</a>, <a href='#EMMO_971a2a1d_d923_47ac_9315_2187e7594542' onclick="if(!document.getElementById('EMMO_971a2a1d_d923_47ac_9315_2187e7594542')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_971a2a1d_d923_47ac_9315_2187e7594542'; return false;}">CellVolume</a>, <a href='#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375' onclick="if(!document.getElementById('EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375'; return false;}">UnitCell</a>, <a href='#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969' onclick="if(!document.getElementById('EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969'; return false;}">LatticeParameterGamma</a>, <a href='#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64' onclick="if(!document.getElementById('EMMO_987e01f4_da01_4e15_9620_e3c814a48e64')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64'; return false;}">LatticeParameterC</a>, <a href='#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76' onclick="if(!document.getElementById('EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76'; return false;}">LatticeParameterBeta</a>, <a href='#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721' onclick="if(!document.getElementById('EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721'; return false;}">CrystalStructure</a>, <a href='#EMMO_4f586c18_897b_4568_94b8_3960592c1438' onclick="if(!document.getElementById('EMMO_4f586c18_897b_4568_94b8_3960592c1438')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_4f586c18_897b_4568_94b8_3960592c1438'; return false;}">LatticeParameterAlpha</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4"></div>
+   <div id="Cubic"></div>
+
+Cubic
+^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4' onclick="if(!document.getElementById('EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Cubic</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with 4 threefold axes of rotation.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'cubic'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7"></div>
+   <div id="FractionalPosition"></div>
+
+FractionalPosition
+^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7' onclick="if(!document.getElementById('EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">FractionalPosition</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A position expressed in fractional coordinates with respect to an origin and three spatial vectors.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef'>RatioQuantity</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_2ff07b07_c447_490f_903a_f6a72a12d7bf'>Shape3Vector</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_216efd86_d095_49db_bc74_c9f808577940' onclick="if(!document.getElementById('EMMO_216efd86_d095_49db_bc74_c9f808577940')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_216efd86_d095_49db_bc74_c9f808577940'; return false;}">FractionalPositionB</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669' onclick="if(!document.getElementById('EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669'; return false;}">FractionalPositionA</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6' onclick="if(!document.getElementById('EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6'; return false;}">FractionalPositionC</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669"></div>
+   <div id="FractionalPositionA"></div>
+
+FractionalPositionA
+^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669' onclick="if(!document.getElementById('EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">FractionalPositionA</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Fractional position of a site along the a direction.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_fract_x</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef'>RatioQuantity</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_216efd86_d095_49db_bc74_c9f808577940"></div>
+   <div id="FractionalPositionB"></div>
+
+FractionalPositionB
+^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_216efd86_d095_49db_bc74_c9f808577940' onclick="if(!document.getElementById('EMMO_216efd86_d095_49db_bc74_c9f808577940')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_216efd86_d095_49db_bc74_c9f808577940'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_216efd86_d095_49db_bc74_c9f808577940</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">FractionalPositionB</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Fractional position of a site along the b direction.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_fract_y</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef'>RatioQuantity</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6"></div>
+   <div id="FractionalPositionC"></div>
+
+FractionalPositionC
+^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6' onclick="if(!document.getElementById('EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">FractionalPositionC</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Fractional position of a site along the c direction.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_fract_z</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef'>RatioQuantity</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6"></div>
+   <div id="HallSymbol"></div>
+
+HallSymbol
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6' onclick="if(!document.getElementById('EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">HallSymbol</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A symbol that uniquely defines the space group and its reference to a particular coordinate system.<br><br>References:<br>- Hall, S. R. (1981). Acta Cryst. A37, 517-525; erratum (1981), A37, 921.<br>- International Tables for Crystallography, Vol. B (2001), Chapter 1.4, Appendix 1.4.2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_space_group_name_Hall</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_6028825a_008a_4163_96fb_0af1bdc15695' onclick="if(!document.getElementById('EMMO_6028825a_008a_4163_96fb_0af1bdc15695')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695'; return false;}">CrystallographicSymbol</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) only <a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">Spacegroup</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_f3295691_a01e_4454_a40e_35903ad93485"></div>
+   <div id="HermannMauguinSymbol"></div>
+
+HermannMauguinSymbol
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_f3295691_a01e_4454_a40e_35903ad93485' onclick="if(!document.getElementById('EMMO_f3295691_a01e_4454_a40e_35903ad93485')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f3295691_a01e_4454_a40e_35903ad93485'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_f3295691_a01e_4454_a40e_35903ad93485</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">HermannMauguinSymbol</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A symbol that uniquely determines the space group.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_space_group_name_H-M_alt</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_6028825a_008a_4163_96fb_0af1bdc15695' onclick="if(!document.getElementById('EMMO_6028825a_008a_4163_96fb_0af1bdc15695')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695'; return false;}">CrystallographicSymbol</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) only <a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">Spacegroup</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7"></div>
+   <div id="Hexagonal"></div>
+
+Hexagonal
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7' onclick="if(!document.getElementById('EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Hexagonal</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with 1 sixfold axes of rotation.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'hexagonal'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0"></div>
+   <div id="LatticeParameter"></div>
+
+LatticeParameter
+^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0' onclick="if(!document.getElementById('EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameter</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The 6 parameters defining the unit cell; a, b, c, alpha, beta, gamma, where a, b, c are the lengths of the 3 lattice vectors spanning the unit cell and alpha, beta, gamma are the angles between them.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6"></div>
+   <div id="LatticeParameterA"></div>
+
+LatticeParameterA
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6' onclick="if(!document.getElementById('EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameterA</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The length of lattice vectors `a`, where lattice vectors `a`, `b` and `c` defines the unit cell,</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_length_a</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_cd2cd0de_e0cc_4ef1_b27e_2e88db027bac'>Length</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_4f586c18_897b_4568_94b8_3960592c1438"></div>
+   <div id="LatticeParameterAlpha"></div>
+
+LatticeParameterAlpha
+^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_4f586c18_897b_4568_94b8_3960592c1438' onclick="if(!document.getElementById('EMMO_4f586c18_897b_4568_94b8_3960592c1438')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_4f586c18_897b_4568_94b8_3960592c1438'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_4f586c18_897b_4568_94b8_3960592c1438</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameterAlpha</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The angle between lattice vectors `b` and `c`, where lattice vectors `a`, `b` and `c` defines the unit cell,</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_angle_alpha</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_f3dd74c0_f480_49e8_9764_33b78638c235'>Angle</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_7d6d49ac_18d2_4c98_b16d_621877272989"></div>
+   <div id="LatticeParameterB"></div>
+
+LatticeParameterB
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989' onclick="if(!document.getElementById('EMMO_7d6d49ac_18d2_4c98_b16d_621877272989')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameterB</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The length of lattice vectors `b`, where lattice vectors `a`, `b` and `c` defines the unit cell,</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_length_b</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_cd2cd0de_e0cc_4ef1_b27e_2e88db027bac'>Length</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76"></div>
+   <div id="LatticeParameterBeta"></div>
+
+LatticeParameterBeta
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76' onclick="if(!document.getElementById('EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameterBeta</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The angle between lattice vectors `a` and `c`, where lattice vectors `a`, `b` and `c` defines the unit cell,</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_angle_beta</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_f3dd74c0_f480_49e8_9764_33b78638c235'>Angle</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_987e01f4_da01_4e15_9620_e3c814a48e64"></div>
+   <div id="LatticeParameterC"></div>
+
+LatticeParameterC
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64' onclick="if(!document.getElementById('EMMO_987e01f4_da01_4e15_9620_e3c814a48e64')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameterC</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The length of lattice vectors `c`, where lattice vectors `a`, `b` and `c` defines the unit cell,</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_length_c</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_cd2cd0de_e0cc_4ef1_b27e_2e88db027bac'>Length</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969"></div>
+   <div id="LatticeParameterGamma"></div>
+
+LatticeParameterGamma
+^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969' onclick="if(!document.getElementById('EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeParameterGamma</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The angle between lattice vectors `a` and `b`, where lattice vectors `a`, `b` and `c` defines the unit cell,</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_angle_gamma</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_f3dd74c0_f480_49e8_9764_33b78638c235'>Angle</a>, <a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e"></div>
+   <div id="LatticeVector"></div>
+
+LatticeVector
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e' onclick="if(!document.getElementById('EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">LatticeVector</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A vector connecting two lattice sites, where the lattice sites defines the periodic structure of a crystal.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_4312cae4_03ba_457e_b35d_0671a7db350c'>PositionVector</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9"></div>
+   <div id="Monoclinic"></div>
+
+Monoclinic
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9' onclick="if(!document.getElementById('EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Monoclinic</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with 1 twofold axes of rotation or<br>1 mirror plane.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'monoclinic'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_49cbd126_1722_436e_a4bd_3363d141bb37"></div>
+   <div id="Occupancy"></div>
+
+Occupancy
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37' onclick="if(!document.getElementById('EMMO_49cbd126_1722_436e_a4bd_3363d141bb37')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Occupancy</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The occupancy of a site. Must be a number between zero and one.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_occupancy</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef'>RatioQuantity</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486'>RealData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de"></div>
+   <div id="Orthorhombic"></div>
+
+Orthorhombic
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de' onclick="if(!document.getElementById('EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Orthorhombic</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with 3 twofold axes of rotation or<br>1 twofold axis of rotation and 2 mirror planes.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'orthorhombic'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4"></div>
+   <div id="PrimitiveUnitCell"></div>
+
+PrimitiveUnitCell
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4' onclick="if(!document.getElementById('EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">PrimitiveUnitCell</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A unit cell that contains exactly one lattice point. It is the smallest possible cell.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375' onclick="if(!document.getElementById('EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375'; return false;}">UnitCell</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5"></div>
+   <div id="RotationMatrix"></div>
+
+RotationMatrix
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5' onclick="if(!document.getElementById('EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">RotationMatrix</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A rotation matrix.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce' onclick="if(!document.getElementById('EMMO_8411829d_faba_479a_8d37_d961dc41c9ce')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce'; return false;}">Shape3x3Matrix</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_8411829d_faba_479a_8d37_d961dc41c9ce"></div>
+   <div id="Shape3x3Matrix"></div>
+
+Shape3x3Matrix
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce' onclick="if(!document.getElementById('EMMO_8411829d_faba_479a_8d37_d961dc41c9ce')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Shape3x3Matrix</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A real 3x3 matrix, made of three vectors with three elements each.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_1cba0b27_15d0_4326_933f_379d0b3565b6'>Matrix</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5' onclick="if(!document.getElementById('EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5'; return false;}">RotationMatrix</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 3 <a href='https://w3id.org/emmo#EMMO_2ff07b07_c447_490f_903a_f6a72a12d7bf'>Shape3Vector</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550"></div>
+   <div id="Site"></div>
+
+Site
+^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550' onclick="if(!document.getElementById('EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Site</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A site within a unit cell related to the position of a species.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_[]</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec' onclick="if(!document.getElementById('EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec'; return false;}">SiteLabel</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37' onclick="if(!document.getElementById('EMMO_49cbd126_1722_436e_a4bd_3363d141bb37')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37'; return false;}">Occupancy</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b' onclick="if(!document.getElementById('EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b'; return false;}">SymmetryMultiplicity</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0' onclick="if(!document.getElementById('EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0'; return false;}">Species</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7' onclick="if(!document.getElementById('EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7'; return false;}">FractionalPosition</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166' onclick="if(!document.getElementById('EMMO_f12310ea_4957_49cb_8ff0_1d13849de166')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166'; return false;}">WyckoffSymbol</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec"></div>
+   <div id="SiteLabel"></div>
+
+SiteLabel
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec' onclick="if(!document.getElementById('EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SiteLabel</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A unique identifier for a particular site in the crystal.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_label</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_6028825a_008a_4163_96fb_0af1bdc15695' onclick="if(!document.getElementById('EMMO_6028825a_008a_4163_96fb_0af1bdc15695')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695'; return false;}">CrystallographicSymbol</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853"></div>
+   <div id="Spacegroup"></div>
+
+Spacegroup
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Spacegroup</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The symmetry group that represents the symmetry of a crystal, in terms of the set of all its symmetry operations.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_space_group_[]</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> some <a href='#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce' onclick="if(!document.getElementById('EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce'; return false;}">SymmetryOperationString</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> some <a href='#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0' onclick="if(!document.getElementById('EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0'; return false;}">SpacegroupNumber</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> some <a href='#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76' onclick="if(!document.getElementById('EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76'; return false;}">SpacegroupSettingNumber</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> some <a href='#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6' onclick="if(!document.getElementById('EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6'; return false;}">HallSymbol</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> some <a href='#EMMO_f3295691_a01e_4454_a40e_35903ad93485' onclick="if(!document.getElementById('EMMO_f3295691_a01e_4454_a40e_35903ad93485')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f3295691_a01e_4454_a40e_35903ad93485'; return false;}">HermannMauguinSymbol</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> some <a href='#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c' onclick="if(!document.getElementById('EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c'; return false;}">CrystalSystem</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0"></div>
+   <div id="SpacegroupNumber"></div>
+
+SpacegroupNumber
+^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0' onclick="if(!document.getElementById('EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SpacegroupNumber</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Ispace_group_IT_number.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Ispace_group_IT_number.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A number between 1 and 230 that uniquely identifies the space group.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_space_group_IT_number</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_ba882f34_0d71_4e4f_9d92_0c076c633a2c'>PureNumberQuantity</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_f8bd64d5_5d3e_4ad4_a46e_c30714fecb7f'>IntegerData</a></li><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) only <a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">Spacegroup</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76"></div>
+   <div id="SpacegroupSettingNumber"></div>
+
+SpacegroupSettingNumber
+^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76' onclick="if(!document.getElementById('EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SpacegroupSettingNumber</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A number that stands for the space group setting, i.e. the choice of origin (and basis).</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_ba882f34_0d71_4e4f_9d92_0c076c633a2c'>PureNumberQuantity</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) only <a href='#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853' onclick="if(!document.getElementById('EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853'; return false;}">Spacegroup</a></li><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_f8bd64d5_5d3e_4ad4_a46e_c30714fecb7f'>IntegerData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0"></div>
+   <div id="Species"></div>
+
+Species
+^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0' onclick="if(!document.getElementById('EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Species</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">altLabel</span></td>
+    <td class="element-table-value">ChemicalSpecies</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_label.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_label.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">iupacReference</span></td>
+    <td class="element-table-value"><a href='https://doi.org/10.1351/goldbook.CT01038'>https://doi.org/10.1351/goldbook.CT01038</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A symbol that stands for a constituent.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_label</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_6028825a_008a_4163_96fb_0af1bdc15695' onclick="if(!document.getElementById('EMMO_6028825a_008a_4163_96fb_0af1bdc15695')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695'; return false;}">CrystallographicSymbol</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) some <a href='#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605' onclick="if(!document.getElementById('EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605'; return false;}">Constituent</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b"></div>
+   <div id="SymmetryMultiplicity"></div>
+
+SymmetryMultiplicity
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b' onclick="if(!document.getElementById('EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SymmetryMultiplicity</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The number of different sites that are generated by the application of the space-group symmetry to the coordinates given for this site.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_site_symmetry_multiplicity</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_ba882f34_0d71_4e4f_9d92_0c076c633a2c'>PureNumberQuantity</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0'>hasNumericalPart</a> some <a href='https://w3id.org/emmo#EMMO_f8bd64d5_5d3e_4ad4_a46e_c30714fecb7f'>IntegerData</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01"></div>
+   <div id="SymmetryOperation"></div>
+
+SymmetryOperation
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01' onclick="if(!document.getElementById('EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SymmetryOperation</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A symmetry operation is an action that leaves an object looking the same after it has been carried out.<br><br>Mathematically it is described by a rotation followed by a translation.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_54ee6b5e_5261_44a8_86eb_5717e7fdb9d0'>Mathematical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5' onclick="if(!document.getElementById('EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5'; return false;}">RotationMatrix</a></li><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 1 <a href='#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798' onclick="if(!document.getElementById('EMMO_bf4315d5_0a42_44c1_917e_9057789ea798')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798'; return false;}">TranslationVector</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+.. admonition:: Example
+
+
+   For example, if we take a molecule of water and rotate it by 180° about an axis passing through the central O atom (between the two H atoms) it will look the same as before.
+
+
+
+.. raw:: html
+
+   <div id="EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce"></div>
+   <div id="SymmetryOperationString"></div>
+
+SymmetryOperationString
+^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce' onclick="if(!document.getElementById('EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SymmetryOperationString</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A parsable string giving one of the symmetry operations of the space group in algebraic form.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_space_group_symop_operation_xyz</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) some <a href='#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01' onclick="if(!document.getElementById('EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01'; return false;}">SymmetryOperation</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+.. admonition:: Example
+
+
+   x,1/2-y,1/2+z
+
+
+
+.. raw:: html
+
+   <div id="EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8"></div>
+   <div id="Tetragonal"></div>
+
+Tetragonal
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8' onclick="if(!document.getElementById('EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Tetragonal</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with 1 fourfold axes of rotation.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'tetragonal'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_bf4315d5_0a42_44c1_917e_9057789ea798"></div>
+   <div id="TranslationVector"></div>
+
+TranslationVector
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798' onclick="if(!document.getElementById('EMMO_bf4315d5_0a42_44c1_917e_9057789ea798')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">TranslationVector</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A translation vector.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_2ff07b07_c447_490f_903a_f6a72a12d7bf'>Shape3Vector</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84"></div>
+   <div id="Triclinic"></div>
+
+Triclinic
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84' onclick="if(!document.getElementById('EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Triclinic</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with no symmetry axis.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'triclinic'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b"></div>
+   <div id="Trigonal"></div>
+
+Trigonal
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b' onclick="if(!document.getElementById('EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Trigonal</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A crystal system with 1 threefold axes of rotation.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a> value 'trigonal'</li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375"></div>
+   <div id="UnitCell"></div>
+
+UnitCell
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375' onclick="if(!document.getElementById('EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">UnitCell</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A periodic unit in a crystal structure. It is spanned by three lattice vectors.</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_cell_[]</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06' onclick="if(!document.getElementById('EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06'; return false;}">Crystallographical</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4' onclick="if(!document.getElementById('EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4'; return false;}">PrimitiveUnitCell</a>, <a href='#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff' onclick="if(!document.getElementById('EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff'; return false;}">ConventionalUnitCell</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a> exactly 3 <a href='https://w3id.org/emmo#EMMO_a1bd0bfc_5464_43ce_a1a2_947b58dc0f89'>LatticeVector</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> some <a href='#EMMO_971a2a1d_d923_47ac_9315_2187e7594542' onclick="if(!document.getElementById('EMMO_971a2a1d_d923_47ac_9315_2187e7594542')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_971a2a1d_d923_47ac_9315_2187e7594542'; return false;}">CellVolume</a></li><li><a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a> exactly 6 <a href='#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0' onclick="if(!document.getElementById('EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0'; return false;}">LatticeParameter</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_f12310ea_4957_49cb_8ff0_1d13849de166"></div>
+   <div id="WyckoffSymbol"></div>
+
+WyckoffSymbol
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166' onclick="if(!document.getElementById('EMMO_f12310ea_4957_49cb_8ff0_1d13849de166')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">WyckoffSymbol</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifMatch</span></td>
+    <td class="element-table-value"><a href='https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_Wyckoff_symbol.html'>https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_Wyckoff_symbol.html</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The Wyckoff symbol (letter) as listed in the space-group tables of International Tables for Crystallography Vol. A (2002).</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">cifLabel</span></td>
+    <td class="element-table-value">_atom_site_Wyckoff_symbol</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#EMMO_6028825a_008a_4163_96fb_0af1bdc15695' onclick="if(!document.getElementById('EMMO_6028825a_008a_4163_96fb_0af1bdc15695')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695'; return false;}">CrystallographicSymbol</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>Inverse(<a href='https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204'>hasProperty</a>) only <a href='#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550' onclick="if(!document.getElementById('EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550'; return false;}">Site</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+.. _crystallography-annotation-properties:
+
+Annotation Properties
+---------------------
+
+.. raw:: html
+
+   <div id="EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702"></div>
+   <div id="cifLabel"></div>
+
+cifLabel
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702' onclick="if(!document.getElementById('EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">cifLabel</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="EMMO_ece80b49_c611_4626_965f_5beb93159c7e"></div>
+   <div id="cifMatch"></div>
+
+cifMatch
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#EMMO_ece80b49_c611_4626_965f_5beb93159c7e' onclick="if(!document.getElementById('EMMO_ece80b49_c611_4626_965f_5beb93159c7e')){window.location.href='https://w3id.org/emmo/domain/crystallography#EMMO_ece80b49_c611_4626_965f_5beb93159c7e'; return false;}">https://w3id.org/emmo/domain/crystallography#EMMO_ece80b49_c611_4626_965f_5beb93159c7e</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">cifMatch</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+

@@ -1,0 +1,3223 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "https://w3id.org/emmo/domain/crystallography", "http://www.w3.org/2001/XMLSchema", "https://w3id.org/emmo" ],
+    "iri" : "https://w3id.org/emmo/domain/crystallography",
+    "version" : "0.1.0",
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0",
+        "type" : "iri"
+      } ],
+      "abstract" : [ {
+        "identifier" : "abstract",
+        "language" : "undefined",
+        "value" : "A crystallography domain ontology based on EMMO and the CIF core dictionary.\n\nIt is implemented as a formal language.",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "0.1.0",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "42",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "70",
+    "type" : "owl:Class"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "82",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "90",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "45",
+    "type" : "owl:Class"
+  }, {
+    "id" : "98",
+    "type" : "owl:disjointUnionOf"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "59",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:disjointUnionOf"
+  }, {
+    "id" : "62",
+    "type" : "owl:Class"
+  }, {
+    "id" : "57",
+    "type" : "owl:Class"
+  }, {
+    "id" : "114",
+    "type" : "owl:Class"
+  }, {
+    "id" : "66",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "118",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "50",
+    "type" : "owl:Class"
+  }, {
+    "id" : "75",
+    "type" : "owl:Class"
+  }, {
+    "id" : "110",
+    "type" : "owl:Class"
+  }, {
+    "id" : "111",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "102",
+    "type" : "owl:Class"
+  }, {
+    "id" : "84",
+    "type" : "owl:Class"
+  }, {
+    "id" : "131",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "101",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
+    "type" : "owl:Class"
+  }, {
+    "id" : "136",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with 3 twofold axes of rotation or\n1 twofold axis of rotation and 2 mirror planes.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Orthorhombic",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_d24f1b42_2767_4096_900b_bf7c9608c7de",
+      "en" : "Orthorhombic"
+    },
+    "id" : "0"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_a2b006f2_bbfd_4dba_bcaa_3fca20cd6be1",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_a2b006f2_bbfd_4dba_bcaa_3fca20cd6be1",
+      "en" : "Solid"
+    },
+    "subClasses" : [ "5" ],
+    "attributes" : [ "external" ],
+    "id" : "4"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_9fa966c7_5231_409e_841f_b4c5fd33732a",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/disciplines/chemistry#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_9fa966c7_5231_409e_841f_b4c5fd33732a"
+    },
+    "subClasses" : [ "7" ],
+    "attributes" : [ "external" ],
+    "id" : "6"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_4312cae4_03ba_457e_b35d_0671a7db350c",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_4312cae4_03ba_457e_b35d_0671a7db350c",
+      "en" : "PositionVector"
+    },
+    "subClasses" : [ "9" ],
+    "attributes" : [ "external" ],
+    "id" : "8"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The angle between lattice vectors `a` and `b`, where lattice vectors `a`, `b` and `c` defines the unit cell,",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameterGamma",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_angle_gamma",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_d6ea1aa1_fe6e_4fbb_bfad_e848fb02a969",
+      "en" : "LatticeParameterGamma"
+    },
+    "id" : "15",
+    "superClasses" : [ "16", "17" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_f3dd74c0_f480_49e8_9764_33b78638c235",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_f3dd74c0_f480_49e8_9764_33b78638c235",
+      "en" : "Angle"
+    },
+    "subClasses" : [ "15", "28", "29" ],
+    "attributes" : [ "external" ],
+    "id" : "17"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_f3295691_a01e_4454_a40e_35903ad93485",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A symbol that uniquely determines the space group.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "HermannMauguinSymbol",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_space_group_name_H-M_alt",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_f3295691_a01e_4454_a40e_35903ad93485",
+      "en" : "HermannMauguinSymbol"
+    },
+    "comment" : {
+      "undefined" : "Note that a given spacegroup may be described by more than one Hermann Mauguin symbol. Spacegroups are therefore best described by spacegroup number."
+    },
+    "id" : "2",
+    "superClasses" : [ "34" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_f8bd64d5_5d3e_4ad4_a46e_c30714fecb7f",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_f8bd64d5_5d3e_4ad4_a46e_c30714fecb7f",
+      "en" : "IntegerData"
+    },
+    "attributes" : [ "external" ],
+    "id" : "35"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_971a2a1d_d923_47ac_9315_2187e7594542",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "Volume of the unit cell.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "CellVolume",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_volume",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_971a2a1d_d923_47ac_9315_2187e7594542",
+      "en" : "CellVolume"
+    },
+    "id" : "36",
+    "superClasses" : [ "16", "37" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with 1 threefold axes of rotation.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Trigonal",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_6d9fe189_71fb_4af7_a991_a028bb90f18b",
+      "en" : "Trigonal"
+    },
+    "id" : "40"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A vector connecting two lattice sites, where the lattice sites defines the periodic structure of a crystal.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeVector",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_6b5e88c8_0d54_4a02_a9ff_6958f6013e0e",
+      "en" : "LatticeVector"
+    },
+    "id" : "9",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A position expressed in fractional coordinates with respect to an origin and three spatial vectors.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "FractionalPosition",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_cd9c28a0_9453_494c_b45e_27eaf3d785e7",
+      "en" : "FractionalPosition"
+    },
+    "id" : "44",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_ba882f34_0d71_4e4f_9d92_0c076c633a2c",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_ba882f34_0d71_4e4f_9d92_0c076c633a2c",
+      "en" : "PureNumberQuantity"
+    },
+    "subClasses" : [ "14", "66", "32" ],
+    "attributes" : [ "external" ],
+    "id" : "65"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A symbol that stands for a constituent.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Species",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_label",
+        "type" : "label"
+      } ],
+      "iupacReference" : [ {
+        "identifier" : "iupacReference",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1351/goldbook.CT01038",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_label.html",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "en",
+        "value" : "ChemicalSpecies",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_a83504f1_b203_40f9_9379_23f0c0b61be0",
+      "en" : "Species"
+    },
+    "comment" : {
+      "undefined" : "A chemical species is a well defined set of one or more atoms/ions. The chemical species can be atom, molecule, ion, radical, and it has a chemical name and chemical formula. The chemical species are associated to the crystalline site in a structure. Note that two otherwise identical molecules with differing orientation in the unit cell will be considered two different species."
+    },
+    "id" : "42",
+    "superClasses" : [ "34" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A number that stands for the space group setting, i.e. the choice of origin (and basis).",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "SpacegroupSettingNumber",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_9bb4432f_b2b5_4de5_9a54_27c427062f76",
+      "en" : "SpacegroupSettingNumber"
+    },
+    "comment" : {
+      "en" : "Typically the space group setting is represented as \"1\" for the standard setting and \"2\" for the alternative setting.\n\nThe setting number does not appear in the CIF core dictionary, but is included in International Tables. The CIF core dictionary recommends usint the '_space_group_crystal_system' instead."
+    },
+    "id" : "32",
+    "superClasses" : [ "65" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_216efd86_d095_49db_bc74_c9f808577940",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "Fractional position of a site along the b direction.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "FractionalPositionB",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_fract_y",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_216efd86_d095_49db_bc74_c9f808577940",
+      "en" : "FractionalPositionB"
+    },
+    "id" : "70",
+    "superClasses" : [ "48", "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_4f586c18_897b_4568_94b8_3960592c1438",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The angle between lattice vectors `b` and `c`, where lattice vectors `a`, `b` and `c` defines the unit cell,",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameterAlpha",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_angle_alpha",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_4f586c18_897b_4568_94b8_3960592c1438",
+      "en" : "LatticeParameterAlpha"
+    },
+    "id" : "28",
+    "superClasses" : [ "16", "17" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A number between 1 and 230 that uniquely identifies the space group.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "SpacegroupNumber",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_space_group_IT_number",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Ispace_group_IT_number.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_6c4a12db_98bd_4dd8_bb90_8801096b5fd0",
+      "en" : "SpacegroupNumber"
+    },
+    "comment" : {
+      "undefined" : "Even though the spacegroups are unique, it is possible to choose the origin and basis differently resulting in different settings."
+    },
+    "id" : "14",
+    "superClasses" : [ "65" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_7d6d49ac_18d2_4c98_b16d_621877272989",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The length of lattice vectors `b`, where lattice vectors `a`, `b` and `c` defines the unit cell,",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameterB",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_length_b",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_7d6d49ac_18d2_4c98_b16d_621877272989",
+      "en" : "LatticeParameterB"
+    },
+    "id" : "55",
+    "superClasses" : [ "16", "59" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_bf4315d5_0a42_44c1_917e_9057789ea798",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A translation vector.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "TranslationVector",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_bf4315d5_0a42_44c1_917e_9057789ea798",
+      "en" : "TranslationVector"
+    },
+    "id" : "73",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "The symmetry group that represents the symmetry of a crystal, in terms of the set of all its symmetry operations.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Spacegroup",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_space_group_[]",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_f03acd96_b5ba_4921_9ae7_80e76d27e853",
+      "en" : "Spacegroup"
+    },
+    "comment" : {
+      "en" : "A spacegroup is commonly identified by its number as given in International Tables for Crystallography Vol. A. Specific settings of the space groups can be identified either by their Hall symbol or by specifying their symmetry operations.\n\nSpecific settings listed in International Tables for Crystallography Vol. A, may also be specified by specifying the setting number in combination with the space group number or Hermann-Mauguin symbol.\n\nThe commonly used Hermann-Mauguin symbol determines the space-group type uniquely but several different Hermann-Mauguin symbols may refer to the same space-group type. A Hermann-Mauguin symbol contains information on the choice of the basis, but not on the choice of origin.  Different formats for the Hermann-Mauguin symbol are found in the symmetry CIF dictionary."
+    },
+    "id" : "3",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with 1 twofold axes of rotation or\n1 mirror plane.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Monoclinic",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e30a1c29_783b_45eb_ac06_1e54f99a2eb9",
+      "en" : "Monoclinic"
+    },
+    "id" : "81"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with 4 threefold axes of rotation.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Cubic",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_b7bc9c85_801b_44c8_a7ad_fe8a52b593c4",
+      "en" : "Cubic"
+    },
+    "id" : "82"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_987e01f4_da01_4e15_9620_e3c814a48e64",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The length of lattice vectors `c`, where lattice vectors `a`, `b` and `c` defines the unit cell,",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameterC",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_length_c",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_987e01f4_da01_4e15_9620_e3c814a48e64",
+      "en" : "LatticeParameterC"
+    },
+    "id" : "47",
+    "superClasses" : [ "16", "59" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_6028825a_008a_4163_96fb_0af1bdc15695",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A symbol that stands for a crystallographical concept in the language of the crystallographical domain.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "CrystallographicSymbol",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_6028825a_008a_4163_96fb_0af1bdc15695",
+      "en" : "CrystallographicSymbol"
+    },
+    "subClasses" : [ "2", "75", "21", "42", "11" ],
+    "intersection" : [ "16", "84" ],
+    "attributes" : [ "intersection" ],
+    "id" : "34"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_8411829d_faba_479a_8d37_d961dc41c9ce",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A real 3x3 matrix, made of three vectors with three elements each.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Shape3x3Matrix",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8411829d_faba_479a_8d37_d961dc41c9ce",
+      "en" : "Shape3x3Matrix"
+    },
+    "subClasses" : [ "68" ],
+    "id" : "61",
+    "superClasses" : [ "62" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A rotation matrix.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "RotationMatrix",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_b5a8a6b3_ffd7_4783_a097_098d47a225c5",
+      "en" : "RotationMatrix"
+    },
+    "comment" : {
+      "en" : "The determinant of a rotation matrix is one."
+    },
+    "id" : "68",
+    "superClasses" : [ "61" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "89",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "90",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_2ff07b07_c447_490f_903a_f6a72a12d7bf",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_2ff07b07_c447_490f_903a_f6a72a12d7bf",
+      "en" : "Shape3Vector"
+    },
+    "subClasses" : [ "73" ],
+    "attributes" : [ "external" ],
+    "id" : "45"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "The 6 parameters defining the unit cell; a, b, c, alpha, beta, gamma, where a, b, c are the lengths of the 3 lattice vectors spanning the unit cell and alpha, beta, gamma are the angles between them.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameter",
+        "type" : "label"
+      } ]
+    },
+    "disjointUnion" : [ "55", "47", "15", "64", "28", "29" ],
+    "label" : {
+      "IRI-based" : "EMMO_e7aa6a92_c28d_457c_be2c_0ac16c8306c0",
+      "en" : "LatticeParameter"
+    },
+    "attributes" : [ "disjointUnion" ],
+    "id" : "98",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A site within a unit cell related to the position of a species.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Site",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_[]",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_ea30edf8_be85_4b92_a649_1cedb3bab550",
+      "en" : "Site"
+    },
+    "id" : "12",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The union of Atom and Molecule.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Constituent",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_203692d9_4bf0_45ae_b4eb_9dc02adae605",
+      "en" : "Constituent"
+    },
+    "comment" : {
+      "undefined" : "The word \"constituent\" means part of a whole. Within the crystallography domain, constituents are defined as the real-world building blocks of a crystal (i.e. atoms or molecules)."
+    },
+    "id" : "7",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The angle between lattice vectors `a` and `c`, where lattice vectors `a`, `b` and `c` defines the unit cell,",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameterBeta",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_angle_beta",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_290e4378_2cab_4d78_bc40_a08a84af4f76",
+      "en" : "LatticeParameterBeta"
+    },
+    "id" : "29",
+    "superClasses" : [ "16", "17" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "Fractional position of a site along the c direction.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "FractionalPositionC",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_fract_z",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e2a89e11_0cab_40c6_9e0b_a391585255c6",
+      "en" : "FractionalPositionC"
+    },
+    "id" : "26",
+    "superClasses" : [ "48", "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_cd2cd0de_e0cc_4ef1_b27e_2e88db027bac",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_cd2cd0de_e0cc_4ef1_b27e_2e88db027bac",
+      "en" : "Length"
+    },
+    "subClasses" : [ "55", "47", "64" ],
+    "attributes" : [ "external" ],
+    "id" : "59"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_69dab453_6596_464d_a21d_d64643f4ed9b",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A crystal is a solid  whos constituents are ordered.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Crystal",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_69dab453_6596_464d_a21d_d64643f4ed9b",
+      "en" : "Crystal"
+    },
+    "id" : "5",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "The name of the system of geometric crystal classes of space groups (crystal system) to which the space group belongs.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "CrystalSystem",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_space_group_crystal_system",
+        "type" : "label"
+      } ]
+    },
+    "disjointUnion" : [ "0", "82", "40", "100", "81", "101", "102" ],
+    "label" : {
+      "IRI-based" : "EMMO_fd642120_d36d_4e3b_bdf2_2cd9acb4995c",
+      "en" : "CrystalSystem"
+    },
+    "comment" : {
+      "en" : "There are 7 crystal systems."
+    },
+    "attributes" : [ "disjointUnion" ],
+    "id" : "23",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_1cba0b27_15d0_4326_933f_379d0b3565b6",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_1cba0b27_15d0_4326_933f_379d0b3565b6",
+      "en" : "Matrix"
+    },
+    "subClasses" : [ "61" ],
+    "attributes" : [ "external" ],
+    "id" : "62"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A periodic unit in a crystal structure. It is spanned by three lattice vectors.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "UnitCell",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_[]",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_79c5bbf6_7429_44c6_a70d_0d3c461b6375",
+      "en" : "UnitCell"
+    },
+    "subClasses" : [ "110", "111" ],
+    "comment" : {
+      "en" : "A unit cell is ca be described by either specifying the three lattice vectors that it is spanned by, or by 6 the lattice parameters (the length of and angles between the 3 lattice vectors)."
+    },
+    "id" : "57",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_49cbd126_1722_436e_a4bd_3363d141bb37",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The occupancy of a site. Must be a number between zero and one.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Occupancy",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_occupancy",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_49cbd126_1722_436e_a4bd_3363d141bb37",
+      "en" : "Occupancy"
+    },
+    "id" : "114",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The number of different sites that are generated by the application of the space-group symmetry to the coordinates given for this site.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "SymmetryMultiplicity",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_site_symmetry_multiplicity",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_5ab885af_eff7_4cc7_954c_cf107c54735b",
+      "en" : "SymmetryMultiplicity"
+    },
+    "id" : "66",
+    "superClasses" : [ "65" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A parsable string giving one of the symmetry operations of the space group in algebraic form.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "SymmetryOperationString",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_space_group_symop_operation_xyz",
+        "type" : "label"
+      } ],
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "en",
+        "value" : "x,1/2-y,1/2+z",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_931eb95d_d8ee_41c4_93ae_3d22df839bce",
+      "en" : "SymmetryOperationString"
+    },
+    "comment" : {
+      "en" : "If W is a matrix representation of the rotational part of the symmetry operation defined by the positions and signs of x, y and z, and w is a column of translations defined by fractions, an equivalent position X' is generated from a given position X by the equation\n\n             X' = W X + w"
+    },
+    "id" : "19",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_18d180e4_5e3e_42f7_820c_e08951223486",
+      "en" : "RealData"
+    },
+    "attributes" : [ "external" ],
+    "id" : "27"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A symbol that uniquely defines the space group and its reference to a particular coordinate system.\n\nReferences:\n- Hall, S. R. (1981). Acta Cryst. A37, 517-525; erratum (1981), A37, 921.\n- International Tables for Crystallography, Vol. B (2001), Chapter 1.4, Appendix 1.4.2",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "HallSymbol",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_space_group_name_Hall",
+        "type" : "label"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Ispace_group_name_Hall.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e3b30772_419b_49f4_a401_7f536bd4c9e6",
+      "en" : "HallSymbol"
+    },
+    "id" : "21",
+    "superClasses" : [ "34" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_54ee6b5e_5261_44a8_86eb_5717e7fdb9d0",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/disciplines/units/siunits#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_54ee6b5e_5261_44a8_86eb_5717e7fdb9d0"
+    },
+    "subClasses" : [ "50" ],
+    "attributes" : [ "external" ],
+    "id" : "118"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_f1a51559_aa3d_43a0_9327_918039f0dfed",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_f1a51559_aa3d_43a0_9327_918039f0dfed",
+      "en" : "Volume"
+    },
+    "subClasses" : [ "36" ],
+    "attributes" : [ "external" ],
+    "id" : "37"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A symmetry operation is an action that leaves an object looking the same after it has been carried out.\n\nMathematically it is described by a rotation followed by a translation.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "SymmetryOperation",
+        "type" : "label"
+      } ],
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "undefined",
+        "value" : "For example, if we take a molecule of water and rotate it by 180° about an axis passing through the central O atom (between the two H atoms) it will look the same as before.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_c70c483e_8e3c_4fd4_97eb_bf9ae3981a01",
+      "en" : "SymmetryOperation"
+    },
+    "id" : "50",
+    "superClasses" : [ "118" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A unique identifier for a particular site in the crystal.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "SiteLabel",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_label",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_afd5401b_0b6d_4c4d_8559_e84473cc08ec",
+      "en" : "SiteLabel"
+    },
+    "id" : "75",
+    "superClasses" : [ "34" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "A unit cell that contains exactly one lattice point. It is the smallest possible cell.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "PrimitiveUnitCell",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_fdfa5395_9c32_4a7b_a15a_f6fa015662d4",
+      "en" : "PrimitiveUnitCell"
+    },
+    "comment" : {
+      "undefined" : "There may be several choices of primitive unit cell, hence it is not unique."
+    },
+    "id" : "110",
+    "superClasses" : [ "57" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "The smallest unit cell that contains the same point group symmetries as the overall lattice.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "ConventionalUnitCell",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_fcd69e5c_cc4a_4db8_b157_3f437c3cfdff",
+      "en" : "ConventionalUnitCell"
+    },
+    "comment" : {
+      "en" : "The conventional unit cell is the one that is referred to in International Tables for Crystallography vol. A."
+    },
+    "id" : "111",
+    "superClasses" : [ "57" ]
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef",
+      "en" : "RatioQuantity"
+    },
+    "subClasses" : [ "114", "44", "70", "39", "26" ],
+    "attributes" : [ "external" ],
+    "id" : "48"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with 1 fourfold axes of rotation.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Tetragonal",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_bb8a0a34_25dd_4262_b264_8750f6acc2b8",
+      "en" : "Tetragonal"
+    },
+    "id" : "102"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/disciplines/units/siunits#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527"
+    },
+    "attributes" : [ "external" ],
+    "id" : "84"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The crystal structure describes of the ordered arrangement of species in a crystal.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "CrystalStructure",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_6a340d67_c6cb_4348_8537_d9aa0e768721",
+      "en" : "CrystalStructure"
+    },
+    "id" : "131",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The symbolic object defining the basis for crystallography.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Crystallographical",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_78a3d6f9_0bbd_4b44_a9a9_baf3df276a06",
+      "en" : "Crystallographical"
+    },
+    "subClasses" : [ "57", "55", "98", "3", "12", "19", "64", "36", "29", "39", "26", "23", "47", "15", "70", "28", "131" ],
+    "id" : "16",
+    "superClasses" : [ "136" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with 1 sixfold axes of rotation.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Hexagonal",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_43b8c657_3fbf_4613_9fb3_0f3a377711a7",
+      "en" : "Hexagonal"
+    },
+    "id" : "101"
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The length of lattice vectors `a`, where lattice vectors `a`, `b` and `c` defines the unit cell,",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "LatticeParameterA",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_cell_length_a",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Icell_length_.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_35e0d181_d10b_45b8_9f8b_c12a56ae45e6",
+      "en" : "LatticeParameterA"
+    },
+    "id" : "64",
+    "superClasses" : [ "16", "59" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "Fractional position of a site along the a direction.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "FractionalPositionA",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_fract_x",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_fract_.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_b2b8e17f_c6d0_4bdf_94f8_ebf7870df669",
+      "en" : "FractionalPositionA"
+    },
+    "id" : "39",
+    "superClasses" : [ "48", "16" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_f12310ea_4957_49cb_8ff0_1d13849de166",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "undefined",
+        "value" : "The Wyckoff symbol (letter) as listed in the space-group tables of International Tables for Crystallography Vol. A (2002).",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "WyckoffSymbol",
+        "type" : "label"
+      } ],
+      "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702" : [ {
+        "identifier" : "EMMO_eb6c14cd_f958_489a_8f1a_e9de7c056702",
+        "language" : "undefined",
+        "value" : "_atom_site_Wyckoff_symbol",
+        "type" : "label"
+      } ],
+      "EMMO_ece80b49_c611_4626_965f_5beb93159c7e" : [ {
+        "identifier" : "EMMO_ece80b49_c611_4626_965f_5beb93159c7e",
+        "language" : "undefined",
+        "value" : "https://www.iucr.org/__data/iucr/cifdic_html/1/cif_core.dic/Iatom_site_Wyckoff_symbol.html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_f12310ea_4957_49cb_8ff0_1d13849de166",
+      "en" : "WyckoffSymbol"
+    },
+    "id" : "11",
+    "superClasses" : [ "34" ]
+  }, {
+    "iri" : "https://w3id.org/emmo/domain/crystallography#EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84",
+    "baseIri" : "https://w3id.org/emmo/domain/crystallography",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ],
+      "elucidation" : [ {
+        "identifier" : "elucidation",
+        "language" : "en",
+        "value" : "A crystal system with no symmetry axis.",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "Triclinic",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_97fae38b_87db_4cc2_9b06_87df1ec09c84",
+      "en" : "Triclinic"
+    },
+    "id" : "100"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8",
+    "baseIri" : "https://w3id.org/emmo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/disciplines/units/siunits#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8"
+    },
+    "subClasses" : [ "16" ],
+    "attributes" : [ "external" ],
+    "id" : "136"
+  } ],
+  "property" : [ {
+    "id" : "1",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "10",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "13",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "18",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "20",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "22",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "24",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "25",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "30",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "31",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "33",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "38",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "41",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "43",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "46",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "49",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "51",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "52",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "53",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "54",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "56",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "80",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "91",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "94",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "96",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "99",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "103",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "107",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "108",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "109",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "112",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "113",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "116",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "117",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "119",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "120",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "121",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "122",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "123",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "124",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "125",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "126",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "127",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "128",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "129",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "130",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "132",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "133",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "134",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "135",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "137",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "138",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "139",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "140",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "141",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "3",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "2",
+    "attributes" : [ "object", "allValues", "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "12",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "11",
+    "attributes" : [ "object", "allValues", "external" ],
+    "id" : "10"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "14",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "3",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "13"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "19",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe",
+      "en" : "hasSpatialTile"
+    },
+    "domain" : "3",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "18"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "21",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "3",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "20"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "23",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "3",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "22"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "2",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "3",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "24"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "26",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "25"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "15",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "30"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "32",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "3",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "31"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "3",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "21",
+    "attributes" : [ "object", "allValues", "external" ],
+    "id" : "33"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "39",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "38"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "7",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "42",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "41"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "45",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "44",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "43"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "47",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "46"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "50",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "19",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "49"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "3",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "32",
+    "attributes" : [ "object", "allValues", "external" ],
+    "id" : "51"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "35",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "32",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "52"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "35",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "14",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "53"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "55",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "54"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "36",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "57",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "56"
+  }, {
+    "range" : "59",
+    "domain" : "47",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "58"
+  }, {
+    "range" : "62",
+    "domain" : "61",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "60"
+  }, {
+    "range" : "59",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "63"
+  }, {
+    "range" : "61",
+    "domain" : "68",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "67"
+  }, {
+    "range" : "34",
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "69"
+  }, {
+    "range" : "59",
+    "domain" : "55",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "71"
+  }, {
+    "range" : "45",
+    "domain" : "73",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "72"
+  }, {
+    "range" : "34",
+    "domain" : "75",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "74"
+  }, {
+    "range" : "34",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "76"
+  }, {
+    "range" : "34",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "77"
+  }, {
+    "range" : "34",
+    "domain" : "21",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "78"
+  }, {
+    "range" : "65",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "79"
+  }, {
+    "range" : "65",
+    "domain" : "66",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "80"
+  }, {
+    "range" : "65",
+    "domain" : "14",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "83"
+  }, {
+    "range" : "17",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "85"
+  }, {
+    "range" : "8",
+    "domain" : "9",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "86"
+  }, {
+    "range" : "17",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "87"
+  }, {
+    "range" : "17",
+    "domain" : "28",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "88"
+  }, {
+    "range" : "6",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "91"
+  }, {
+    "range" : "4",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "92"
+  }, {
+    "range" : "16",
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "93"
+  }, {
+    "range" : "16",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "94"
+  }, {
+    "range" : "16",
+    "domain" : "47",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "95"
+  }, {
+    "range" : "16",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "96"
+  }, {
+    "range" : "16",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "97"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "89",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_23b579e1_8088_45b5_9975_064014026c42",
+      "en" : "symbolValue"
+    },
+    "domain" : "90",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "99"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_9380ab64_0363_4804_b13f_3a8a94119a76",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "90",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_9380ab64_0363_4804_b13f_3a8a94119a76",
+      "en" : "hasProperPart"
+    },
+    "domain" : "90",
+    "attributes" : [ "object", "external" ],
+    "id" : "103"
+  }, {
+    "range" : "16",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "104"
+  }, {
+    "range" : "16",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "105"
+  }, {
+    "range" : "16",
+    "domain" : "3",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "106"
+  }, {
+    "range" : "16",
+    "domain" : "98",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "107"
+  }, {
+    "range" : "16",
+    "domain" : "19",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "108"
+  }, {
+    "range" : "16",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "109"
+  }, {
+    "range" : "48",
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "112"
+  }, {
+    "range" : "48",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "113"
+  }, {
+    "range" : "16",
+    "domain" : "55",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "115"
+  }, {
+    "range" : "16",
+    "domain" : "57",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "116"
+  }, {
+    "range" : "48",
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "117"
+  }, {
+    "range" : "48",
+    "domain" : "114",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "119"
+  }, {
+    "range" : "48",
+    "domain" : "70",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "120"
+  }, {
+    "range" : "57",
+    "domain" : "111",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "121"
+  }, {
+    "range" : "57",
+    "domain" : "110",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "122"
+  }, {
+    "range" : "37",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "123"
+  }, {
+    "range" : "118",
+    "domain" : "50",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "124"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "64",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "125"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "114",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "126"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "28",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "127"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "35",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "66",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "128"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_dc57d998_23db_4d8e_b2cd_f346b195b846",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "7",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/foundation/mereocausality#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_dc57d998_23db_4d8e_b2cd_f346b195b846"
+    },
+    "domain" : "5",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "129"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "12",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe",
+      "en" : "hasSpatialTile"
+    },
+    "domain" : "131",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "130"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "5",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "131",
+    "attributes" : [ "object", "allValues", "external" ],
+    "id" : "132"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "3",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_e1097637_70d2_4895_973f_2396f04fa204",
+      "en" : "hasProperty"
+    },
+    "domain" : "14",
+    "attributes" : [ "object", "allValues", "external" ],
+    "id" : "133"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "70",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "134"
+  }, {
+    "iri" : "https://w3id.org/emmo#EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+    "baseIri" : "https://w3id.org/emmo",
+    "range" : "27",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://w3id.org/emmo/domain/crystallography#",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EMMO_8ef3cd6d_ae58_4a8d_9fc0_ad8f49015cd0",
+      "en" : "hasNumericalPart"
+    },
+    "domain" : "29",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "135"
+  }, {
+    "range" : "136",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "137"
+  }, {
+    "range" : "16",
+    "domain" : "70",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "138"
+  }, {
+    "range" : "16",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "139"
+  }, {
+    "range" : "16",
+    "domain" : "131",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "140"
+  }, {
+    "range" : "16",
+    "domain" : "28",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "141"
+  } ]
+}

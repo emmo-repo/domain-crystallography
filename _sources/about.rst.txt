@@ -1,0 +1,20 @@
+===============
+crystallography
+===============
+
+:Ontology IRI: `https://w3id.org/emmo/domain/crystallography <https://w3id.org/emmo/domain/crystallography>`__
+:Namespace: https://w3id.org/emmo/domain/crystallography#
+:Version IRI: `https://w3id.org/emmo/domain/0.1.0/crystallography <https://w3id.org/emmo/domain/0.1.0/crystallography>`__
+:Version Info: 0.1.0
+
+Abstract
+--------
+
+A crystallography domain ontology based on EMMO and the CIF core dictionary.
+
+It is implemented as a formal language.
+
+Details
+-------
+
+:License: `https://creativecommons.org/licenses/by/4.0 <https://creativecommons.org/licenses/by/4.0>`__
