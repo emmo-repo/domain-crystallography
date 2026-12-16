@@ -12,8 +12,7 @@
 <https://w3id.org/emmo/domain/crystallography> rdf:type owl:Ontology ;
                                                owl:versionIRI <https://w3id.org/emmo/domain/crystallography/0.1.0> ;
                                                owl:versionInfo "0.1.0" ;
-                                               # FIXME: Add version when redirections support it
-                                               owl:imports <https://w3id.org/emmo/domain/crystallography/dependencies> ;
+                                               owl:imports <https://w3id.org/emmo/domain/crystallography/0.1.0/dependencies> ;
                                                dcterms:abstract """A crystallography domain ontology based on EMMO and the CIF core dictionary.
 
 It is implemented as a formal language.""" ;
